@@ -1,0 +1,92 @@
+year,cause,incidents,dead,missing,dead_and_missing
+2014,Accidental death,3,3,0,3
+2014,Drowning,139,1135,2745,3880
+2014,"Harsh environmental conditions / lack of adequate shelter, food, water",114,144,0,144
+2014,Mixed or unknown,213,437,819,1256
+2014,Sickness / lack of access to adequate healthcare,1,5,0,5
+2014,Vehicle accident / death linked to hazardous transport,41,103,0,103
+2014,Violence,21,52,0,52
+2015,Accidental death,9,10,1,11
+2015,Drowning,302,2325,2161,4486
+2015,"Harsh environmental conditions / lack of adequate shelter, food, water",212,390,0,390
+2015,Mixed or unknown,248,690,366,1056
+2015,Sickness / lack of access to adequate healthcare,49,125,0,125
+2015,Vehicle accident / death linked to hazardous transport,128,476,0,476
+2015,Violence,86,305,112,417
+2016,Accidental death,7,41,0,41
+2016,Drowning,299,1683,3471,5154
+2016,"Harsh environmental conditions / lack of adequate shelter, food, water",224,355,5,360
+2016,Mixed or unknown,492,1228,306,1534
+2016,Sickness / lack of access to adequate healthcare,109,224,0,224
+2016,Vehicle accident / death linked to hazardous transport,196,589,0,589
+2016,Violence,182,354,0,354
+2017,Accidental death,5,6,0,6
+2017,Drowning,367,1234,2393,3627
+2017,"Harsh environmental conditions / lack of adequate shelter, food, water",207,587,55,642
+2017,Mixed or unknown,440,1011,62,1073
+2017,Sickness / lack of access to adequate healthcare,78,109,0,109
+2017,Vehicle accident / death linked to hazardous transport,254,554,3,557
+2017,Violence,137,389,0,389
+2018,Accidental death,9,15,0,15
+2018,Drowning,361,1092,1670,2762
+2018,"Harsh environmental conditions / lack of adequate shelter, food, water",141,237,1,238
+2018,Mixed or unknown,495,799,85,884
+2018,Sickness / lack of access to adequate healthcare,226,251,0,251
+2018,Vehicle accident / death linked to hazardous transport,251,602,1,603
+2018,Violence,160,271,0,271
+2019,Accidental death,17,22,0,22
+2019,Drowning,341,796,1707,2503
+2019,"Harsh environmental conditions / lack of adequate shelter, food, water",127,293,6,299
+2019,Mixed or unknown,607,1177,66,1243
+2019,Sickness / lack of access to adequate healthcare,259,293,1,294
+2019,Vehicle accident / death linked to hazardous transport,283,669,3,672
+2019,Violence,183,399,0,399
+2020,Accidental death,237,306,0,306
+2020,Drowning,392,1038,1728,2766
+2020,"Harsh environmental conditions / lack of adequate shelter, food, water",152,232,89,321
+2020,Mixed or unknown,294,456,15,471
+2020,Sickness / lack of access to adequate healthcare,67,68,30,98
+2020,Vehicle accident / death linked to hazardous transport,105,176,8,184
+2020,Violence,79,154,6,160
+2021,Accidental death,92,103,0,103
+2021,Drowning,520,1466,1989,3455
+2021,"Harsh environmental conditions / lack of adequate shelter, food, water",279,512,310,822
+2021,Mixed or unknown,275,445,75,520
+2021,Sickness / lack of access to adequate healthcare,135,139,16,155
+2021,Vehicle accident / death linked to hazardous transport,403,717,0,717
+2021,Violence,183,455,15,470
+2022,Accidental death,138,163,2,165
+2022,Drowning,629,1498,2431,3929
+2022,"Harsh environmental conditions / lack of adequate shelter, food, water",261,433,68,501
+2022,Mixed or unknown,316,363,137,500
+2022,Sickness / lack of access to adequate healthcare,296,315,1,316
+2022,Vehicle accident / death linked to hazardous transport,420,803,22,825
+2022,Violence,228,980,6,986
+2023,Accidental death,169,261,0,261
+2023,Drowning,511,1588,2961,4549
+2023,"Harsh environmental conditions / lack of adequate shelter, food, water",353,519,217,736
+2023,Mixed or unknown,325,721,42,763
+2023,Sickness / lack of access to adequate healthcare,494,504,0,504
+2023,Vehicle accident / death linked to hazardous transport,523,1070,7,1077
+2023,Violence,334,858,7,865
+2024,Accidental death,185,268,53,321
+2024,Drowning,565,1926,2719,4645
+2024,"Harsh environmental conditions / lack of adequate shelter, food, water",317,492,359,851
+2024,Mixed or unknown,438,738,290,1028
+2024,Sickness / lack of access to adequate healthcare,665,685,0,685
+2024,Vehicle accident / death linked to hazardous transport,428,748,90,838
+2024,Violence,299,827,8,835
+2025,Accidental death,168,174,1,175
+2025,Drowning,406,1347,2874,4221
+2025,"Harsh environmental conditions / lack of adequate shelter, food, water",196,501,114,615
+2025,Mixed or unknown,337,450,613,1063
+2025,Sickness / lack of access to adequate healthcare,638,653,2,655
+2025,Vehicle accident / death linked to hazardous transport,295,520,3,523
+2025,Violence,312,532,144,676
+2026,Accidental death,91,96,0,96
+2026,Drowning,370,1181,2509,3690
+2026,"Harsh environmental conditions / lack of adequate shelter, food, water",195,390,340,730
+2026,Mixed or unknown,245,340,488,828
+2026,Sickness / lack of access to adequate healthcare,256,263,0,263
+2026,Vehicle accident / death linked to hazardous transport,232,363,71,434
+2026,Violence,176,258,3,261

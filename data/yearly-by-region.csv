@@ -1,0 +1,180 @@
+year,region,incidents,dead,missing,dead_and_missing
+2014,Caribbean,10,31,42,73
+2014,Central America,10,117,0,117
+2014,Eastern Africa,15,180,78,258
+2014,Eastern Asia,2,5,9,14
+2014,Europe,18,22,0,22
+2014,Mediterranean,65,725,2561,3286
+2014,Middle Africa,1,251,0,251
+2014,North America,385,428,0,428
+2014,Northern Africa,8,28,62,90
+2014,South-eastern Asia,11,39,798,837
+2014,Southern Asia,2,2,0,2
+2014,Western Asia,4,51,14,65
+2015,Caribbean,9,33,35,68
+2015,Central America,83,151,1,152
+2015,Eastern Africa,51,109,47,156
+2015,Eastern Asia,1,0,15,15
+2015,Europe,56,143,0,143
+2015,Mediterranean,207,2200,1855,4055
+2015,North America,382,515,0,515
+2015,Northern Africa,184,699,37,736
+2015,South America,2,2,0,2
+2015,South-eastern Asia,21,315,592,907
+2015,Southern Africa,1,3,0,3
+2015,Southern Asia,2,22,0,22
+2015,Western Africa,24,64,25,89
+2015,Western Asia,10,65,33,98
+2016,Caribbean,16,22,93,115
+2016,Central America,145,238,3,241
+2016,Eastern Africa,110,212,38,250
+2016,Eastern Asia,1,1,2,3
+2016,Europe,53,65,0,65
+2016,Mediterranean,210,1676,3430,5106
+2016,North America,476,552,1,553
+2016,Northern Africa,383,1260,151,1411
+2016,South America,11,39,6,45
+2016,South-eastern Asia,13,151,38,189
+2016,Southern Africa,2,15,0,15
+2016,Southern Asia,1,14,0,14
+2016,Western Africa,21,96,0,96
+2016,Western Asia,66,133,20,153
+2017,Caribbean,14,44,126,170
+2017,Central America,134,155,7,162
+2017,Eastern Africa,30,108,23,131
+2017,Eastern Asia,1,1,0,1
+2017,Europe,46,59,0,59
+2017,Mediterranean,232,969,2170,3139
+2017,Middle Africa,3,4,0,4
+2017,North America,395,453,6,459
+2017,Northern Africa,283,1030,0,1030
+2017,South-eastern Asia,32,205,104,309
+2017,Southern Africa,2,2,0,2
+2017,Southern Asia,133,223,0,223
+2017,Western Africa,131,455,51,506
+2017,Western Asia,50,182,26,208
+2018,Caribbean,7,10,29,39
+2018,Central America,125,141,5,146
+2018,Central Asia,1,52,0,52
+2018,Eastern Africa,112,239,25,264
+2018,Eastern Asia,1,3,0,3
+2018,Europe,79,110,7,117
+2018,Mediterranean,205,744,1593,2337
+2018,Middle Africa,16,86,1,87
+2018,North America,328,386,2,388
+2018,Northern Africa,388,652,21,673
+2018,South America,11,27,3,30
+2018,South-eastern Asia,28,82,18,100
+2018,Southern Africa,1,1,0,1
+2018,Southern Asia,16,34,0,34
+2018,Western Africa,265,445,6,451
+2018,Western Asia,59,255,47,302
+2019,Caribbean,11,65,95,160
+2019,Central America,163,205,31,236
+2019,Eastern Africa,32,120,19,139
+2019,Eastern Asia,1,5,0,5
+2019,Europe,75,143,17,160
+2019,Mediterranean,172,462,1423,1885
+2019,Middle Africa,44,65,6,71
+2019,North America,314,431,3,434
+2019,Northern Africa,355,752,106,858
+2019,South America,14,34,5,39
+2019,South-eastern Asia,77,236,5,241
+2019,Southern Asia,69,168,0,168
+2019,Western Africa,449,784,58,842
+2019,Western Asia,40,179,15,194
+2020,Caribbean,13,19,144,163
+2020,Central America,150,160,6,166
+2020,Eastern Africa,26,172,36,208
+2020,Eastern Asia,2,1,1,2
+2020,Europe,52,80,4,84
+2020,Mediterranean,199,548,876,1424
+2020,Middle Africa,9,19,0,19
+2020,North America,383,398,4,402
+2020,Northern Africa,88,202,400,602
+2020,South America,48,98,1,99
+2020,South-eastern Asia,12,98,53,151
+2020,Southern Asia,270,386,35,421
+2020,Western Africa,35,140,303,443
+2020,Western Asia,38,109,13,122
+2021,Caribbean,25,107,139,246
+2021,Central America,191,315,11,326
+2021,Eastern Africa,26,114,98,212
+2021,Europe,86,126,8,134
+2021,Mediterranean,292,908,1142,2050
+2021,North America,487,679,2,681
+2021,Northern Africa,148,533,897,1430
+2021,South America,75,121,30,151
+2021,South-eastern Asia,9,49,28,77
+2021,Southern Africa,2,7,6,13
+2021,Southern Asia,486,710,5,715
+2021,Western Africa,14,80,28,108
+2021,Western Asia,41,88,11,99
+2022,Caribbean,40,105,265,370
+2022,Central America,282,354,134,488
+2022,Eastern Africa,47,58,6,64
+2022,Eastern Asia,1,1,0,1
+2022,Europe,108,150,15,165
+2022,Mediterranean,318,942,1467,2409
+2022,Middle Africa,4,39,0,39
+2022,North America,482,594,38,632
+2022,Northern Africa,117,404,351,755
+2022,South America,35,58,0,58
+2022,South-eastern Asia,32,158,139,297
+2022,Southern Africa,6,61,3,64
+2022,Southern Asia,693,702,182,884
+2022,Western Africa,23,74,35,109
+2022,Western Asia,98,855,32,887
+2023,Caribbean,26,43,236,279
+2023,Central America,286,520,44,564
+2023,Eastern Africa,101,197,23,220
+2023,Eastern Asia,6,31,4,35
+2023,Europe,93,152,6,158
+2023,Mediterranean,301,1128,2027,3155
+2023,North America,454,490,4,494
+2023,Northern Africa,158,501,343,844
+2023,South America,21,76,0,76
+2023,South-eastern Asia,22,405,22,427
+2023,Southern Asia,1080,1122,0,1122
+2023,Western Africa,65,350,461,811
+2023,Western Asia,90,506,64,570
+2024,Caribbean,21,39,263,302
+2024,Central America,281,402,13,415
+2024,Eastern Africa,74,228,150,378
+2024,Eastern Asia,2,2,0,2
+2024,Europe,108,241,4,245
+2024,Mediterranean,357,963,1610,2573
+2024,Middle Africa,1,7,1,8
+2024,North America,451,472,40,512
+2024,Northern Africa,135,437,396,833
+2024,South America,28,40,5,45
+2024,South-eastern Asia,36,497,377,874
+2024,Southern Asia,1315,1629,26,1655
+2024,Western Africa,62,621,476,1097
+2024,Western Asia,17,106,158,264
+2025,Caribbean,25,80,51,131
+2025,Central America,73,78,15,93
+2025,Eastern Africa,113,176,38,214
+2025,Eastern Asia,2,4,0,4
+2025,Europe,75,95,4,99
+2025,Mediterranean,331,903,1283,2186
+2025,North America,138,145,2,147
+2025,Northern Africa,105,372,397,769
+2025,South America,29,57,0,57
+2025,South-eastern Asia,30,143,777,920
+2025,Southern Asia,1290,1528,26,1554
+2025,Western Africa,61,265,646,911
+2025,Western Asia,69,331,512,843
+2026,Caribbean,14,26,21,47
+2026,Central America,54,71,34,105
+2026,Eastern Africa,101,325,144,469
+2026,Europe,44,67,4,71
+2026,Mediterranean,286,827,1498,2325
+2026,Middle Africa,1,1,0,1
+2026,North America,110,114,2,116
+2026,Northern Africa,50,161,167,328
+2026,South America,12,15,1,16
+2026,South-eastern Asia,19,48,835,883
+2026,Southern Asia,788,926,23,949
+2026,Western Africa,33,218,680,898
+2026,Western Asia,46,92,2,94

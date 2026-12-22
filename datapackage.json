@@ -1,0 +1,737 @@
+{
+  "name": "missing-migrants",
+  "title": "Migrant Deaths and Disappearances Worldwide since 2014",
+  "description": "More than 87,000 people have been recorded dead or missing on migration routes since 2014, 9,200 of them in 2024, the deadliest year recorded. Every recorded incident with its date, place, route and cause, and yearly totals by route, region and cause.",
+  "keywords": [
+    "migrant deaths",
+    "missing migrants data",
+    "migrant deaths by year",
+    "Mediterranean migrant deaths",
+    "migrant deaths by route",
+    "US-Mexico border deaths",
+    "refugee deaths at sea",
+    "migrant shipwrecks"
+  ],
+  "licenses": [
+    {
+      "name": "CC-BY-3.0",
+      "title": "Creative Commons Attribution 3.0 IGO (CC BY 3.0 IGO), the CC BY 3.0 licence for intergovernmental organisations. Attribution: IOM Missing Migrants Project.",
+      "path": "https://creativecommons.org/licenses/by/3.0/igo/legalcode"
+    }
+  ],
+  "sources": [
+    {
+      "title": "IOM Missing Migrants Project, Missing Migrants Project Data, on the Humanitarian Data Exchange",
+      "path": "https://data.humdata.org/dataset/missing-migrants-project-data"
+    },
+    {
+      "title": "International Organization for Migration, Missing Migrants Project",
+      "path": "https://missingmigrants.iom.int/"
+    }
+  ],
+  "upkeep": {
+    "mode": "living",
+    "refresh": "monthly",
+    "workflow": ".github/workflows/update.yml",
+    "gate": {
+      "resources": {
+        "incidents": {
+          "key": [
+            "incident_id",
+            "entry"
+          ],
+          "minRows": 23000
+        },
+        "yearly-totals": {
+          "key": "year",
+          "dateField": "year",
+          "maxKeyLoss": 0
+        },
+        "yearly-by-route": {
+          "key": [
+            "year",
+            "route"
+          ],
+          "dateField": "year"
+        },
+        "yearly-by-region": {
+          "key": [
+            "year",
+            "region"
+          ],
+          "dateField": "year"
+        },
+        "yearly-by-cause": {
+          "key": [
+            "year",
+            "cause"
+          ],
+          "dateField": "year"
+        }
+      }
+    }
+  },
+  "status": "monitored",
+  "resources": [
+    {
+      "name": "incidents",
+      "path": "data/incidents.csv",
+      "title": "Migrant deaths and disappearances: every recorded entry since 2014",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "incident_id",
+          "entry"
+        ],
+        "fields": [
+          {
+            "name": "incident_id",
+            "type": "string",
+            "description": "IOM's identifier for the incident. An incident can have several entries, for example one per nationality."
+          },
+          {
+            "name": "entry",
+            "type": "integer",
+            "description": "Number of the entry within the incident, in date order. Assigned by DataHub."
+          },
+          {
+            "name": "date",
+            "type": "date",
+            "description": "Estimated date of death or, if unknown, the date the body was found or the incident reported. A few entries cover a longer period and carry one date."
+          },
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Calendar year of the date."
+          },
+          {
+            "name": "region",
+            "type": "string",
+            "description": "Region of the world where the incident happened, as IOM groups them."
+          },
+          {
+            "name": "route",
+            "type": "string",
+            "description": "Migration route, as named by IOM. Blank where none is recorded. EHOA means East and Horn of Africa."
+          },
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country where the incident happened or, for incidents at sea, the country IOM assigns it to."
+          },
+          {
+            "name": "location",
+            "type": "string",
+            "description": "Description of the place, sometimes with details of the journey."
+          },
+          {
+            "name": "latitude",
+            "type": "number",
+            "description": "Latitude in degrees; often approximate."
+          },
+          {
+            "name": "longitude",
+            "type": "number",
+            "description": "Longitude in degrees; often approximate."
+          },
+          {
+            "name": "dead",
+            "type": "integer",
+            "description": "People confirmed dead. Blank where IOM gives no figure."
+          },
+          {
+            "name": "missing",
+            "type": "integer",
+            "description": "People missing and presumed dead. Negative where bodies found later are moved from missing to dead. Blank where IOM gives no figure."
+          },
+          {
+            "name": "dead_and_missing",
+            "type": "integer",
+            "description": "Dead plus missing, blanks counted as zero."
+          },
+          {
+            "name": "survivors",
+            "type": "integer",
+            "description": "People known to have survived, where recorded. A few negative values, as published by IOM, look like corrections."
+          },
+          {
+            "name": "female",
+            "type": "integer",
+            "description": "Dead or missing people recorded as female. Blank where unknown."
+          },
+          {
+            "name": "male",
+            "type": "integer",
+            "description": "Dead or missing people recorded as male. Blank where unknown. One value is negative, as published by IOM."
+          },
+          {
+            "name": "children",
+            "type": "integer",
+            "description": "Dead or missing people recorded as under 18, usually also counted as female or male. Blank where unknown."
+          },
+          {
+            "name": "cause",
+            "type": "string",
+            "description": "Cause of death, in IOM's seven groups."
+          },
+          {
+            "name": "region_of_origin",
+            "type": "string",
+            "description": "Region the people came from. (P) means presumed."
+          },
+          {
+            "name": "country_of_origin",
+            "type": "string",
+            "description": "Country or countries the people came from; Unknown where not recorded."
+          },
+          {
+            "name": "source_quality",
+            "type": "integer",
+            "description": "How well sourced the entry is, from 1 to 5: 1 a single media report, 2 uncorroborated eyewitness or survey accounts, 3 several media reports, 4 a humanitarian organisation with direct knowledge, 5 official sources or several humanitarian organisations.",
+            "constraints": {
+              "minimum": 1,
+              "maximum": 5
+            }
+          },
+          {
+            "name": "source_url",
+            "type": "string",
+            "description": "Web address or addresses of the report, where given. About 500 long lists of links are cut off with an ellipsis in IOM's own file."
+          },
+          {
+            "name": "identical_to_earlier_entry",
+            "type": "boolean",
+            "description": "True if every value is the same as in another entry for the same incident. Some may be entered twice, others are separate people; all are counted in the totals."
+          }
+        ]
+      }
+    },
+    {
+      "name": "yearly-totals",
+      "path": "data/yearly-totals.csv",
+      "title": "Migrant deaths and disappearances worldwide by year",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "year"
+        ],
+        "fields": [
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Calendar year."
+          },
+          {
+            "name": "incidents",
+            "type": "integer",
+            "description": "Number of separate incidents recorded."
+          },
+          {
+            "name": "dead",
+            "type": "integer",
+            "description": "People confirmed dead."
+          },
+          {
+            "name": "missing",
+            "type": "integer",
+            "description": "People missing and presumed dead, mostly at sea, whose bodies had not been recovered."
+          },
+          {
+            "name": "dead_and_missing",
+            "type": "integer",
+            "description": "Dead plus missing. A minimum: many deaths are never recorded."
+          },
+          {
+            "name": "last_date",
+            "type": "date",
+            "description": "Date of the latest entry in that year."
+          },
+          {
+            "name": "part_year",
+            "type": "boolean",
+            "description": "True for the year still in progress."
+          }
+        ]
+      }
+    },
+    {
+      "name": "yearly-by-route",
+      "path": "data/yearly-by-route.csv",
+      "title": "Migrant deaths and disappearances by year and migration route",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "year",
+          "route"
+        ],
+        "fields": [
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Calendar year."
+          },
+          {
+            "name": "route",
+            "type": "string",
+            "description": "Migration route, as named by IOM. EHOA means East and Horn of Africa."
+          },
+          {
+            "name": "incidents",
+            "type": "integer",
+            "description": "Number of separate incidents recorded."
+          },
+          {
+            "name": "dead",
+            "type": "integer",
+            "description": "People confirmed dead."
+          },
+          {
+            "name": "missing",
+            "type": "integer",
+            "description": "People missing and presumed dead, mostly at sea, whose bodies had not been recovered."
+          },
+          {
+            "name": "dead_and_missing",
+            "type": "integer",
+            "description": "Dead plus missing. A minimum: many deaths are never recorded."
+          }
+        ]
+      }
+    },
+    {
+      "name": "yearly-by-region",
+      "path": "data/yearly-by-region.csv",
+      "title": "Migrant deaths and disappearances by year and region",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "year",
+          "region"
+        ],
+        "fields": [
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Calendar year."
+          },
+          {
+            "name": "region",
+            "type": "string",
+            "description": "Region of the world where the incidents happened, as IOM groups them."
+          },
+          {
+            "name": "incidents",
+            "type": "integer",
+            "description": "Number of separate incidents recorded."
+          },
+          {
+            "name": "dead",
+            "type": "integer",
+            "description": "People confirmed dead."
+          },
+          {
+            "name": "missing",
+            "type": "integer",
+            "description": "People missing and presumed dead, mostly at sea, whose bodies had not been recovered."
+          },
+          {
+            "name": "dead_and_missing",
+            "type": "integer",
+            "description": "Dead plus missing. A minimum: many deaths are never recorded."
+          }
+        ]
+      }
+    },
+    {
+      "name": "yearly-by-cause",
+      "path": "data/yearly-by-cause.csv",
+      "title": "Migrant deaths and disappearances by year and cause",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "year",
+          "cause"
+        ],
+        "fields": [
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Calendar year."
+          },
+          {
+            "name": "cause",
+            "type": "string",
+            "description": "Cause of death, in IOM's seven groups."
+          },
+          {
+            "name": "incidents",
+            "type": "integer",
+            "description": "Number of separate incidents recorded. An incident with entries under two causes is counted under both."
+          },
+          {
+            "name": "dead",
+            "type": "integer",
+            "description": "People confirmed dead."
+          },
+          {
+            "name": "missing",
+            "type": "integer",
+            "description": "People missing and presumed dead, mostly at sea, whose bodies had not been recovered."
+          },
+          {
+            "name": "dead_and_missing",
+            "type": "integer",
+            "description": "Dead plus missing. A minimum: many deaths are never recorded."
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "deaths-by-year",
+      "title": "2024 was the deadliest year on record for migrants: 9,200 people recorded dead or missing",
+      "description": "People recorded dead, or missing and presumed dead, on migration routes worldwide each year. The current year is unfinished, and its count will rise as reports arrive.",
+      "resources": [
+        "yearly-totals"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 340,
+        "transform": [
+          {
+            "calculate": "isDate(datum.year) ? utcyear(datum.year) : toNumber(datum.year)",
+            "as": "yr"
+          },
+          {
+            "calculate": "toNumber(datum.dead)",
+            "as": "Dead"
+          },
+          {
+            "calculate": "toNumber(datum.missing)",
+            "as": "Missing, presumed dead"
+          },
+          {
+            "calculate": "toNumber(datum.dead_and_missing)",
+            "as": "total"
+          },
+          {
+            "joinaggregate": [
+              {
+                "op": "max",
+                "field": "total",
+                "as": "top"
+              }
+            ]
+          },
+          {
+            "calculate": "isDate(datum.last_date) ? datum.last_date : toDate(datum.last_date)",
+            "as": "last"
+          },
+          {
+            "calculate": "toString(datum.part_year) == 'true'",
+            "as": "part"
+          },
+          {
+            "calculate": "datum.part ? 'to ' + utcFormat(datum.last, '%-d %b') : datum.total == datum.top ? format(round(datum.total / 100) * 100, ',d') : ''",
+            "as": "label"
+          }
+        ],
+        "layer": [
+          {
+            "transform": [
+              {
+                "fold": [
+                  "Dead",
+                  "Missing, presumed dead"
+                ],
+                "as": [
+                  "series",
+                  "people"
+                ]
+              },
+              {
+                "calculate": "datum.series == 'Dead' ? 0 : 1",
+                "as": "o"
+              }
+            ],
+            "mark": {
+              "type": "bar"
+            },
+            "encoding": {
+              "x": {
+                "field": "yr",
+                "type": "ordinal",
+                "axis": {
+                  "title": "Year",
+                  "format": "d",
+                  "labelAngle": 0,
+                  "labelOverlap": true
+                }
+              },
+              "y": {
+                "field": "people",
+                "type": "quantitative",
+                "stack": "zero",
+                "axis": {
+                  "title": "People recorded dead or missing",
+                  "format": ",d",
+                  "tickCount": 5
+                },
+                "scale": {
+                  "domainMax": 10000
+                }
+              },
+              "order": {
+                "field": "o",
+                "type": "quantitative"
+              },
+              "color": {
+                "field": "series",
+                "type": "nominal",
+                "title": null,
+                "scale": {
+                  "domain": [
+                    "Dead",
+                    "Missing, presumed dead"
+                  ],
+                  "range": [
+                    "#111827",
+                    "#8b929d"
+                  ]
+                },
+                "legend": {
+                  "orient": "top",
+                  "labelLimit": 300
+                }
+              },
+              "tooltip": [
+                {
+                  "field": "yr",
+                  "title": "Year",
+                  "type": "quantitative",
+                  "format": "d"
+                },
+                {
+                  "field": "series",
+                  "title": "Recorded as"
+                },
+                {
+                  "field": "people",
+                  "type": "quantitative",
+                  "title": "People",
+                  "format": ",d"
+                },
+                {
+                  "field": "total",
+                  "type": "quantitative",
+                  "title": "Dead or missing",
+                  "format": ",d"
+                }
+              ]
+            }
+          },
+          {
+            "mark": {
+              "type": "text",
+              "dy": -8,
+              "fontSize": 11.5,
+              "fontWeight": "bold",
+              "color": "#111827"
+            },
+            "encoding": {
+              "x": {
+                "field": "yr",
+                "type": "ordinal"
+              },
+              "y": {
+                "field": "total",
+                "type": "quantitative"
+              },
+              "text": {
+                "field": "label",
+                "type": "nominal"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "deaths-by-route",
+      "title": "27,000 people have been recorded dead or missing in the Central Mediterranean, over three times any other route",
+      "description": "The eight routes with the most people recorded dead or missing since 2014. One in ten people in the records has no route given and is not shown.",
+      "resources": [
+        "yearly-by-route"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 320,
+        "transform": [
+          {
+            "filter": "datum.route != 'No route recorded'"
+          },
+          {
+            "calculate": "toNumber(datum.dead_and_missing)",
+            "as": "n"
+          },
+          {
+            "calculate": "datum.route == 'Eastern Route to/from EHOA' ? 'Horn of Africa, eastern route' : datum.route == 'Western Africa / Atlantic route to the Canary Islands' ? 'West Africa to the Canary Islands' : datum.route == 'US-Mexico border crossing' ? 'US-Mexico border' : datum.route == 'Sahara Desert crossing' ? 'Sahara Desert' : datum.route == 'Bay of Bengal/Andaman Sea' ? 'Bay of Bengal and Andaman Sea' : datum.route",
+            "as": "name"
+          },
+          {
+            "aggregate": [
+              {
+                "op": "sum",
+                "field": "n",
+                "as": "people"
+              }
+            ],
+            "groupby": [
+              "name"
+            ]
+          },
+          {
+            "window": [
+              {
+                "op": "row_number",
+                "as": "rank"
+              }
+            ],
+            "sort": [
+              {
+                "field": "people",
+                "order": "descending"
+              }
+            ]
+          },
+          {
+            "filter": "datum.rank <= 8"
+          },
+          {
+            "calculate": "format(round(datum.people / 100) * 100, ',d')",
+            "as": "label"
+          }
+        ],
+        "layer": [
+          {
+            "mark": {
+              "type": "bar"
+            },
+            "encoding": {
+              "y": {
+                "field": "name",
+                "type": "nominal",
+                "sort": {
+                  "field": "rank",
+                  "op": "min"
+                },
+                "axis": {
+                  "title": null,
+                  "labelLimit": 260,
+                  "labelFontSize": 12,
+                  "ticks": false,
+                  "domain": false
+                }
+              },
+              "x": {
+                "field": "people",
+                "type": "quantitative",
+                "axis": {
+                  "title": "People recorded dead or missing since 2014",
+                  "format": ",d",
+                  "tickCount": 6
+                },
+                "scale": {
+                  "domainMax": 30000
+                }
+              },
+              "color": {
+                "condition": {
+                  "test": "datum.rank == 1",
+                  "value": "#111827"
+                },
+                "value": "#8b929d"
+              },
+              "tooltip": [
+                {
+                  "field": "name",
+                  "type": "nominal",
+                  "title": "Route"
+                },
+                {
+                  "field": "people",
+                  "type": "quantitative",
+                  "title": "Dead or missing",
+                  "format": ",d"
+                }
+              ]
+            }
+          },
+          {
+            "mark": {
+              "type": "text",
+              "align": "left",
+              "dx": 6,
+              "fontSize": 12,
+              "color": "#111827"
+            },
+            "encoding": {
+              "y": {
+                "field": "name",
+                "type": "nominal",
+                "sort": {
+                  "field": "rank",
+                  "op": "min"
+                },
+                "axis": {
+                  "title": null,
+                  "labelLimit": 260,
+                  "labelFontSize": 12,
+                  "ticks": false,
+                  "domain": false
+                }
+              },
+              "x": {
+                "field": "people",
+                "type": "quantitative",
+                "axis": {
+                  "title": "People recorded dead or missing since 2014",
+                  "format": ",d",
+                  "tickCount": 6
+                },
+                "scale": {
+                  "domainMax": 30000
+                }
+              },
+              "text": {
+                "field": "label",
+                "type": "nominal"
+              },
+              "tooltip": [
+                {
+                  "field": "name",
+                  "type": "nominal",
+                  "title": "Route"
+                },
+                {
+                  "field": "people",
+                  "type": "quantitative",
+                  "title": "Dead or missing",
+                  "format": ",d"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

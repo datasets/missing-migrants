@@ -1,0 +1,304 @@
+year,route,incidents,dead,missing,dead_and_missing
+2014,Caribbean to US,6,6,10,16
+2014,Central Mediterranean,51,641,2485,3126
+2014,Eastern Mediterranean,9,54,47,101
+2014,Eastern Route to/from EHOA,15,184,81,265
+2014,Haiti to Dominican Republic,1,8,0,8
+2014,Mainland Europe to the UK,16,17,0,17
+2014,No route recorded,29,431,839,1270
+2014,Route to Southern Africa,1,17,0,17
+2014,Sahara Desert crossing,7,28,33,61
+2014,Syria to Türkiye,3,30,11,41
+2014,US-Mexico border crossing,386,429,0,429
+2014,Western Africa / Atlantic route to the Canary Islands,1,0,29,29
+2014,Western Balkans,1,4,0,4
+2014,Western Mediterranean,5,30,29,59
+2015,Afghanistan to Iran,1,20,0,20
+2015,Bay of Bengal/Andaman Sea,5,0,543,543
+2015,Caribbean to US,1,0,13,13
+2015,Central Mediterranean,59,1562,1587,3149
+2015,Darien,3,7,0,7
+2015,Dominican Republic to Puerto Rico,1,1,0,1
+2015,Eastern Mediterranean,130,595,209,804
+2015,Eastern Route to/from EHOA,32,89,33,122
+2015,Haiti to Dominican Republic,3,5,0,5
+2015,Mainland Europe to the UK,32,33,0,33
+2015,No route recorded,124,639,85,724
+2015,Northern Route from EHOA,9,18,0,18
+2015,Route to Southern Africa,13,29,1,30
+2015,Sahara Desert crossing,161,638,0,638
+2015,Sea crossings to Mayotte,4,27,46,73
+2015,Syria to Türkiye,2,2,0,2
+2015,Türkiye-Europe land route,1,2,0,2
+2015,US-Mexico border crossing,412,555,2,557
+2015,Venezuela to Caribbean,1,5,0,5
+2015,Western Africa / Atlantic route to the Canary Islands,5,20,62,82
+2015,Western Balkans,16,31,0,31
+2015,Western Mediterranean,18,43,59,102
+2016,Afghanistan to Iran,1,14,0,14
+2016,Caribbean to US,7,15,38,53
+2016,Central Mediterranean,133,1318,3226,4544
+2016,Darien,9,44,6,50
+2016,Dominican Republic to Puerto Rico,1,1,0,1
+2016,Eastern Mediterranean,53,331,103,434
+2016,Eastern Route to/from EHOA,53,106,56,162
+2016,Haiti to Dominican Republic,2,2,0,2
+2016,Horn of Africa Route,16,19,0,19
+2016,Iran to Türkiye,1,1,0,1
+2016,Italy to France,5,5,0,5
+2016,Mainland Europe to the UK,22,22,0,22
+2016,Naf River crossing,7,50,9,59
+2016,No route recorded,162,413,81,494
+2016,Northern Route from EHOA,21,36,0,36
+2016,Route to Southern Africa,20,70,0,70
+2016,Sahara Desert crossing,366,1253,0,1253
+2016,Sea crossings to Mayotte,2,8,2,10
+2016,Syria to Türkiye,51,80,0,80
+2016,US-Mexico border crossing,529,612,9,621
+2016,Venezuela to Caribbean,1,1,0,1
+2016,Western Africa / Atlantic route to the Canary Islands,5,18,151,169
+2016,Western Balkans,17,28,0,28
+2016,Western Mediterranean,24,27,101,128
+2017,Afghanistan to Iran,96,126,0,126
+2017,Bay of Bengal/Andaman Sea,3,29,41,70
+2017,Caribbean to US,1,0,2,2
+2017,Central Mediterranean,161,825,2028,2853
+2017,Darien,1,7,0,7
+2017,Dominican Republic to Puerto Rico,6,8,28,36
+2017,Eastern Mediterranean,11,48,14,62
+2017,Eastern Route to/from EHOA,11,132,12,144
+2017,Haiti to Dominican Republic,4,18,8,26
+2017,Horn of Africa Route,6,10,0,10
+2017,Iran to Türkiye,7,26,0,26
+2017,Italy to France,10,10,0,10
+2017,Mainland Europe to the UK,8,8,0,8
+2017,Naf River crossing,20,127,48,175
+2017,No route recorded,207,455,120,575
+2017,Northern Route from EHOA,8,21,0,21
+2017,Route to Southern Africa,8,35,0,35
+2017,Sahara Desert crossing,350,1277,51,1328
+2017,Sea crossings to Mayotte,4,8,23,31
+2017,Syria to Türkiye,31,81,0,81
+2017,Türkiye-Europe land route,2,4,0,4
+2017,US-Mexico border crossing,458,517,10,527
+2017,Western Africa / Atlantic route to the Canary Islands,1,1,0,1
+2017,Western Balkans,12,21,0,21
+2017,Western Mediterranean,60,96,128,224
+2018,Afghanistan to Iran,1,5,0,5
+2018,Bay of Bengal/Andaman Sea,2,2,9,11
+2018,Caribbean to US,1,0,2,2
+2018,Central Mediterranean,61,288,1026,1314
+2018,DRC to Uganda,2,5,1,6
+2018,Darien,2,3,3,6
+2018,Dominican Republic to Puerto Rico,3,2,14,16
+2018,Eastern Mediterranean,19,105,69,174
+2018,Eastern Route to/from EHOA,29,167,43,210
+2018,Haiti to Dominican Republic,1,1,0,1
+2018,Horn of Africa Route,25,32,0,32
+2018,Iran to Türkiye,5,11,0,11
+2018,Italy to France,6,6,0,6
+2018,Mainland Europe to the UK,11,10,1,11
+2018,Naf River crossing,1,3,0,3
+2018,No route recorded,317,711,25,736
+2018,Northern Route from EHOA,5,6,0,6
+2018,Route to Southern Africa,36,99,0,99
+2018,Sahara Desert crossing,498,842,0,842
+2018,Sea crossings to Mayotte,6,7,25,32
+2018,Syria to Türkiye,33,47,0,47
+2018,Türkiye-Europe land route,25,54,6,60
+2018,US-Mexico border crossing,391,451,4,455
+2018,Western Africa / Atlantic route to the Canary Islands,5,16,27,43
+2018,Western Balkans,32,43,4,47
+2018,Western Mediterranean,125,351,498,849
+2019,Afghanistan to Iran,30,65,0,65
+2019,Central Mediterranean,63,284,978,1262
+2019,Darien,4,21,19,40
+2019,Dominican Republic to Puerto Rico,2,3,3,6
+2019,Eastern Mediterranean,24,57,14,71
+2019,Eastern Route to/from EHOA,31,172,33,205
+2019,Haiti to Dominican Republic,2,10,1,11
+2019,Horn of Africa Route,7,8,0,8
+2019,Iran to Türkiye,8,60,0,60
+2019,Italy to France,2,2,0,2
+2019,Mainland Europe to the UK,11,50,0,50
+2019,Naf River crossing,1,4,0,4
+2019,No route recorded,619,1235,18,1253
+2019,Sahara Desert crossing,455,906,6,912
+2019,Sea crossings to Mayotte,2,3,1,4
+2019,Syria to Türkiye,5,6,0,6
+2019,Türkiye-Europe land route,14,32,0,32
+2019,US-Mexico border crossing,395,519,20,539
+2019,Venezuela to Caribbean,3,2,82,84
+2019,Western Africa / Atlantic route to the Canary Islands,12,38,164,202
+2019,Western Balkans,41,51,13,64
+2019,Western Mediterranean,85,121,431,552
+2020,Afghanistan to Iran,265,292,5,297
+2020,Bay of Bengal/Andaman Sea,7,106,74,180
+2020,Caribbean to US,1,0,18,18
+2020,Central Mediterranean,105,389,612,1001
+2020,Darien,4,5,0,5
+2020,Dominican Republic to Puerto Rico,5,10,48,58
+2020,Eastern Mediterranean,18,65,29,94
+2020,Eastern Route to/from EHOA,17,44,13,57
+2020,Iran to Türkiye,5,73,6,79
+2020,Italy to France,1,1,0,1
+2020,Mainland Europe to the UK,7,10,3,13
+2020,No route recorded,158,282,66,348
+2020,Route to Southern Africa,3,104,0,104
+2020,Sahara Desert crossing,56,147,2,149
+2020,Sea crossings to Mayotte,6,24,23,47
+2020,Syria to Türkiye,1,4,0,4
+2020,Türkiye-Europe land route,27,27,7,34
+2020,US-Mexico border crossing,477,500,9,509
+2020,Venezuela to Caribbean,3,36,33,69
+2020,Western Africa / Atlantic route to the Canary Islands,57,183,692,875
+2020,Western Balkans,26,34,1,35
+2020,Western Mediterranean,76,94,235,329
+2021,Afghanistan to Iran,471,484,0,484
+2021,Bay of Bengal/Andaman Sea,2,9,1,10
+2021,Belarus-EU border,21,21,0,21
+2021,Caribbean to US,11,8,59,67
+2021,Central Mediterranean,161,662,891,1553
+2021,Darien,13,43,8,51
+2021,Dominican Republic to Puerto Rico,5,10,55,65
+2021,Eastern Mediterranean,18,67,44,111
+2021,Eastern Route to/from EHOA,22,97,40,137
+2021,Haiti to Dominican Republic,1,1,0,1
+2021,Horn of Africa Route,1,1,0,1
+2021,Iran to Türkiye,6,16,0,16
+2021,Italy to France,3,3,0,3
+2021,Mainland Europe to the UK,16,40,5,45
+2021,Naf River crossing,1,6,0,6
+2021,No route recorded,216,674,83,757
+2021,Route to Southern Africa,4,29,25,54
+2021,Sahara Desert crossing,55,263,44,307
+2021,Sea crossings to Mayotte,2,24,39,63
+2021,Syria to Türkiye,1,1,0,1
+2021,Türkiye-Europe land route,39,43,12,55
+2021,US-Mexico border crossing,592,801,12,813
+2021,Venezuela to Caribbean,2,10,17,27
+2021,Western Africa / Atlantic route to the Canary Islands,78,306,861,1167
+2021,Western Balkans,28,39,2,41
+2021,Western Mediterranean,113,179,207,386
+2022,Afghanistan to Iran,672,679,0,679
+2022,Bay of Bengal/Andaman Sea,7,62,264,326
+2022,Belarus-EU border,11,11,0,11
+2022,Caribbean to Central America,1,0,17,17
+2022,Caribbean to US,27,73,204,277
+2022,Central Mediterranean,188,545,872,1417
+2022,Darien,64,36,110,146
+2022,Dominican Republic to Puerto Rico,15,38,66,104
+2022,Eastern Mediterranean,41,250,133,383
+2022,Eastern Route to/from EHOA,114,851,31,882
+2022,Haiti to Dominican Republic,2,6,0,6
+2022,Horn of Africa Route,1,2,0,2
+2022,Iran to Türkiye,17,18,0,18
+2022,Italy to France,5,6,0,6
+2022,Mainland Europe to the UK,13,16,0,16
+2022,No route recorded,216,490,87,577
+2022,Northern Route from EHOA,1,1,0,1
+2022,Route to Southern Africa,7,63,3,66
+2022,Sahara Desert crossing,58,206,14,220
+2022,Syria to Türkiye,2,11,0,11
+2022,Türkiye-Europe land route,44,65,9,74
+2022,US-Mexico border crossing,611,739,14,753
+2022,Ukraine to Europe,9,10,7,17
+2022,Venezuela to Caribbean,1,1,0,1
+2022,Western Africa / Atlantic route to the Canary Islands,42,190,369,559
+2022,Western Balkans,27,39,5,44
+2022,Western Mediterranean,89,147,462,609
+2023,Afghanistan to Iran,1044,1058,0,1058
+2023,Bay of Bengal/Andaman Sea,7,395,21,416
+2023,Belarus-EU border,37,39,2,41
+2023,Caribbean to US,12,13,130,143
+2023,Central Mediterranean,207,970,1556,2526
+2023,Darien,37,43,9,52
+2023,Dominican Republic to Puerto Rico,5,4,37,41
+2023,Eastern Mediterranean,31,76,95,171
+2023,Eastern Route to/from EHOA,160,614,87,701
+2023,Haiti to Dominican Republic,1,4,0,4
+2023,Iran to Türkiye,29,30,0,30
+2023,Italy to France,3,3,0,3
+2023,Mainland Europe to the UK,14,21,3,24
+2023,No route recorded,248,668,157,825
+2023,Route to Southern Africa,2,8,0,8
+2023,Sahara Desert crossing,104,417,12,429
+2023,Sea crossings to Mayotte,1,34,0,34
+2023,Türkiye-Europe land route,13,43,0,43
+2023,US-Mexico border crossing,613,735,7,742
+2023,Western Africa / Atlantic route to the Canary Islands,47,217,742,959
+2023,Western Balkans,25,47,0,47
+2023,Western Mediterranean,63,82,376,458
+2024,Afghanistan to Iran,1252,1473,0,1473
+2024,Bay of Bengal/Andaman Sea,11,253,345,598
+2024,Belarus-EU border,24,26,0,26
+2024,Caribbean to Central America,1,1,0,1
+2024,Caribbean to US,8,11,176,187
+2024,Central Mediterranean,231,694,1060,1754
+2024,Darien,107,163,11,174
+2024,Dominican Republic to Puerto Rico,7,9,86,95
+2024,Eastern Mediterranean,57,143,112,255
+2024,Eastern Route to/from EHOA,75,304,254,558
+2024,Haiti to Dominican Republic,1,1,0,1
+2024,Iran to Türkiye,39,42,0,42
+2024,Italy to France,1,1,0,1
+2024,Mainland Europe to the UK,37,82,3,85
+2024,Naf River crossing,10,262,23,285
+2024,No route recorded,221,494,126,620
+2024,Northern Route from EHOA,5,5,0,5
+2024,Route to Southern Africa,1,1,0,1
+2024,Sahara Desert crossing,95,390,95,485
+2024,Sea crossings to Mayotte,5,15,54,69
+2024,Syria to Türkiye,1,2,0,2
+2024,Türkiye-Europe land route,4,6,0,6
+2024,US-Mexico border crossing,525,559,2,561
+2024,Ukraine to Europe,13,74,0,74
+2024,Western Africa / Atlantic route to the Canary Islands,69,506,733,1239
+2024,Western Balkans,19,41,1,42
+2024,Western Mediterranean,69,126,438,564
+2025,Afghanistan to Iran,1202,1323,0,1323
+2025,Bay of Bengal/Andaman Sea,6,84,776,860
+2025,Belarus-EU border,25,32,0,32
+2025,Caribbean to US,1,1,4,5
+2025,Central Mediterranean,139,556,778,1334
+2025,Darien,7,10,0,10
+2025,Dominican Republic to Puerto Rico,4,12,6,18
+2025,Eastern Mediterranean,60,200,169,369
+2025,Eastern Route to/from EHOA,142,417,505,922
+2025,Iran to Türkiye,69,70,0,70
+2025,Mainland Europe to the UK,28,32,4,36
+2025,Naf River crossing,2,8,26,34
+2025,No route recorded,190,443,98,541
+2025,Sahara Desert crossing,111,376,58,434
+2025,Sea crossings to Mayotte,5,26,5,31
+2025,Türkiye-Europe land route,1,2,0,2
+2025,US-Mexico border crossing,163,174,2,176
+2025,Venezuela to Caribbean,1,2,5,7
+2025,Western Africa / Atlantic route to the Canary Islands,37,239,979,1218
+2025,Western Balkans,15,22,0,22
+2025,Western Mediterranean,133,148,336,484
+2026,Afghanistan to Iran,761,846,0,846
+2026,Bay of Bengal/Andaman Sea,4,10,829,839
+2026,Belarus-EU border,2,2,0,2
+2026,Caribbean to Central America,5,5,31,36
+2026,Central Mediterranean,120,299,906,1205
+2026,Darien,1,3,0,3
+2026,Dominican Republic to Puerto Rico,3,5,10,15
+2026,Eastern Mediterranean,50,255,376,631
+2026,Eastern Route to/from EHOA,110,332,129,461
+2026,Haiti to Dominican Republic,1,5,0,5
+2026,Iran to Türkiye,19,51,0,51
+2026,Mainland Europe to the UK,24,34,1,35
+2026,Naf River crossing,3,8,13,21
+2026,No route recorded,83,199,20,219
+2026,Route to Southern Africa,1,3,7,10
+2026,Sahara Desert crossing,25,122,3,125
+2026,Sea crossings to Mayotte,6,38,8,46
+2026,Syria to Türkiye,16,16,0,16
+2026,Türkiye-Europe land route,7,8,3,11
+2026,US-Mexico border crossing,137,148,13,161
+2026,Ukraine to Europe,2,2,0,2
+2026,Venezuela to Caribbean,2,2,0,2
+2026,Western Africa / Atlantic route to the Canary Islands,50,204,844,1048
+2026,Western Balkans,10,21,2,23
+2026,Western Mediterranean,116,273,216,489
