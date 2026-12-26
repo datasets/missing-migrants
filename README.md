@@ -2,7 +2,7 @@ More than 87,000 people have been recorded dead or missing on migration routes s
 
 ## What stands out
 
-- **2024 was the deadliest year recorded**, with 9,200 people dead or missing. For 2025 the count is 7,900, though IOM [said in April 2026](https://www.euronews.com/2026/04/21/almost-8000-people-died-or-disappeared-on-migration-routes-in-2025-iom-says) that aid cuts and less information from the US and Mexico affected the count.
+- **2024 was the deadliest year recorded**, with 9,200 people dead or missing. For 2025 the count is 7,900, though IOM [said in April 2026](https://www.euronews.com/2026/04/21/almost-8000-people-died-or-disappeared-on-migration-routes-in-2025-iom-says) that far fewer people travelled north through Central America after US border changes, and that aid cuts and less information from the US and Mexico also affected the count.
 - **The Central Mediterranean accounts for almost a third of the total**: 27,000 people since 2014, with the worst year in 2016. On 18 April 2015 a single shipwreck south of Lampedusa left 750 people recorded dead and 272 missing, the largest loss of life in the records.
 - **More than half are recorded as drowned**: nearly 50,000 people, and drowning is the main cause in every year.
 - **Four in ten are missing, presumed dead**: 36,900 people, most of them lost at sea.
