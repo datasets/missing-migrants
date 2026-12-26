@@ -472,7 +472,8 @@
                   "title": "Year",
                   "format": "d",
                   "labelAngle": 0,
-                  "labelOverlap": true
+                  "labelOverlap": true,
+                  "labelExpr": "toNumber(datum.value) % 2 === 0 ? datum.label : ''"
                 }
               },
               "y": {
