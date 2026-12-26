@@ -541,10 +541,15 @@
           {
             "mark": {
               "type": "text",
-              "dy": -8,
-              "fontSize": 11.5,
+              "dy": {
+                "expr": "isArray(datum.label) ? -20 : -8"
+              },
+              "fontSize": 11,
               "fontWeight": "bold",
-              "color": "#111827"
+              "color": "#111827",
+              "dx": {
+                "expr": "isArray(datum.label) ? 5 : 0"
+              }
             },
             "encoding": {
               "x": {
@@ -559,7 +564,13 @@
                 "field": "label",
                 "type": "nominal"
               }
-            }
+            },
+            "transform": [
+              {
+                "calculate": "substring(datum.label, 0, 3) === 'to ' ? [slice(datum.label, 0, 5), slice(datum.label, 6)] : datum.label",
+                "as": "label"
+              }
+            ]
           }
         ]
       }
